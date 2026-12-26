@@ -61,8 +61,9 @@ fn expands_only_known_variables() {
 #[test]
 fn a_real_entry_can_be_turned_off_delayed_and_restored() {
     let name = format!("WccTest & <{}>", uuid::Uuid::new_v4().simple());
-    let run = root(Scope::User)
-        .open_subkey_with_flags(RUN, KEY_ALL_ACCESS)
+    // A new account has no such key yet.
+    let (run, _) = root(Scope::User)
+        .create_subkey_with_flags(RUN, KEY_ALL_ACCESS)
         .unwrap();
     struct Cleanup(String);
     impl Drop for Cleanup {
