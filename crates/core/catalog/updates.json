@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "privacy.update.deferFeature", "module": "privacy", "stringKey": "privacy.update.deferFeature", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["Professional", "ProfessionalN", "ProfessionalWorkstation", "ProfessionalWorkstationN", "ProfessionalEducation", "ProfessionalEducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "DeferFeatureUpdates"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}},
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "DeferFeatureUpdatesPeriodInDays"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 90}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.update.deferQuality", "module": "privacy", "stringKey": "privacy.update.deferQuality", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["Professional", "ProfessionalN", "ProfessionalWorkstation", "ProfessionalWorkstationN", "ProfessionalEducation", "ProfessionalEducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "DeferQualityUpdates"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}},
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "DeferQualityUpdatesPeriodInDays"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 7}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.update.excludeDrivers", "module": "privacy", "stringKey": "privacy.update.excludeDrivers", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["Professional", "ProfessionalN", "ProfessionalWorkstation", "ProfessionalWorkstationN", "ProfessionalEducation", "ProfessionalEducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", "name": "ExcludeWUDriversInQualityUpdate"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}}
+      ]
+    }
+  ]
+}

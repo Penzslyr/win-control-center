@@ -1,0 +1,21 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Penzslyr",
+    "homepage": "https://github.com/Penzslyr/win-control-center",
+    "shortDescription": "Windows optimizer that records every settings change so it can be undone",
+    "category": "Utility",
+    "resources": {
+      "../target/release/wcc-helper.exe": "wcc-helper.exe",
+      "../crates/winget/LICENSE-winget-cli.txt": "LICENSE-winget-cli.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "installer/hooks.nsh"
+      }
+    }
+  }
+}

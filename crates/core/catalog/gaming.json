@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "gaming.recording", "module": "gaming", "stringKey": "gaming.recording", "risk": "CAUTION", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "System\\GameConfigStore", "name": "GameDVR_Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR", "name": "AppCaptureEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "gaming.mouseAcceleration", "module": "gaming", "stringKey": "gaming.mouseAcceleration", "risk": "CAUTION", "reversibility": "FULL", "scope": "user", "requires": "signOut", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Control Panel\\Mouse", "name": "MouseSpeed"}, "apply": {"exists": true, "type": "REG_SZ", "data": "0"}, "windowsDefault": {"exists": true, "type": "REG_SZ", "data": "1"}},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Control Panel\\Mouse", "name": "MouseThreshold1"}, "apply": {"exists": true, "type": "REG_SZ", "data": "0"}, "windowsDefault": {"exists": true, "type": "REG_SZ", "data": "6"}},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Control Panel\\Mouse", "name": "MouseThreshold2"}, "apply": {"exists": true, "type": "REG_SZ", "data": "0"}, "windowsDefault": {"exists": true, "type": "REG_SZ", "data": "10"}}
+      ]
+    },
+    {
+      "id": "gaming.responsiveness", "module": "gaming", "stringKey": "gaming.responsiveness", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "reboot", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile", "name": "SystemResponsiveness"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 10}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 20}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "gaming.timerRequests", "module": "gaming", "stringKey": "gaming.timerRequests", "risk": "EXPERT", "reversibility": "FULL", "scope": "machine", "requires": "reboot", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel", "name": "GlobalTimerResolutionRequests"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}}
+      ]
+    }
+  ]
+}

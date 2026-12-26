@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "debloat.app.news", "module": "debloat", "stringKey": "debloat.app.news", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.BingNews_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.weather", "module": "debloat", "stringKey": "debloat.app.weather", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.BingWeather_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.clipchamp", "module": "debloat", "stringKey": "debloat.app.clipchamp", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Clipchamp.Clipchamp_yxz26nhyzhsrt"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.copilot", "module": "debloat", "stringKey": "debloat.app.copilot", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Copilot_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.cortana", "module": "debloat", "stringKey": "debloat.app.cortana", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.549981C3F5F10_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.devHome", "module": "debloat", "stringKey": "debloat.app.devHome", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Windows.DevHome_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.family", "module": "debloat", "stringKey": "debloat.app.family", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "MicrosoftCorporationII.MicrosoftFamily_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.feedbackHub", "module": "debloat", "stringKey": "debloat.app.feedbackHub", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.getHelp", "module": "debloat", "stringKey": "debloat.app.getHelp", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.GetHelp_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.tips", "module": "debloat", "stringKey": "debloat.app.tips", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Getstarted_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.mail", "module": "debloat", "stringKey": "debloat.app.mail", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.maps", "module": "debloat", "stringKey": "debloat.app.maps", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.WindowsMaps_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.office", "module": "debloat", "stringKey": "debloat.app.office", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.mixedReality", "module": "debloat", "stringKey": "debloat.app.mixedReality", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.MixedReality.Portal_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.moviesTv", "module": "debloat", "stringKey": "debloat.app.moviesTv", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.ZuneVideo_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.oneNote", "module": "debloat", "stringKey": "debloat.app.oneNote", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Office.OneNote_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.outlook", "module": "debloat", "stringKey": "debloat.app.outlook", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.OutlookForWindows_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.paint3d", "module": "debloat", "stringKey": "debloat.app.paint3d", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.MSPaint_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.people", "module": "debloat", "stringKey": "debloat.app.people", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.People_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.phoneLink", "module": "debloat", "stringKey": "debloat.app.phoneLink", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.YourPhone_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.powerAutomate", "module": "debloat", "stringKey": "debloat.app.powerAutomate", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.PowerAutomateDesktop_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.quickAssist", "module": "debloat", "stringKey": "debloat.app.quickAssist", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.skype", "module": "debloat", "stringKey": "debloat.app.skype", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.SkypeApp_kzf8qxf38zg5c"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.solitaire", "module": "debloat", "stringKey": "debloat.app.solitaire", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.teams", "module": "debloat", "stringKey": "debloat.app.teams", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "MSTeams_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.tikTok", "module": "debloat", "stringKey": "debloat.app.tikTok", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "BytedancePte.Ltd.TikTok_6yccndn6064se"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.toDo", "module": "debloat", "stringKey": "debloat.app.toDo", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Todos_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.viewer3d", "module": "debloat", "stringKey": "debloat.app.viewer3d", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.Microsoft3DViewer_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.xbox", "module": "debloat", "stringKey": "debloat.app.xbox", "risk": "CAUTION", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.GamingApp_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "debloat.app.xboxConsole", "module": "debloat", "stringKey": "debloat.app.xboxConsole", "risk": "SAFE", "reversibility": "REINSTALL", "scope": "user", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "app", "family": "Microsoft.XboxApp_8wekyb3d8bbwe"}, "apply": {"exists": false}, "windowsDefault": null}
+      ]
+    }
+  ]
+}

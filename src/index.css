@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-hover: var(--hover);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #eef0f3;
+  --panel: #fbfcfd;
+  --line: #d9dde3;
+  --ink: #191c21;
+  --muted: #59616d;
+  --accent: #1f4fbf;
+  --on-accent: #ffffff;
+  --hover: #e2e6eb;
+  --ok: #1b6e43;
+  --warn: #8a5300;
+  --danger: #b3261e;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #15181c;
+  --panel: #1d2126;
+  --line: #31373f;
+  --ink: #e8eaed;
+  --muted: #a0a8b3;
+  --accent: #8fb0ff;
+  --on-accent: #10192e;
+  --hover: #292e35;
+  --ok: #74c69a;
+  --warn: #e5b05c;
+  --danger: #ff9a91;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.45;
+    cursor: default;
+    user-select: none;
+  }
+  h1, h2 { font-family: var(--font-display); text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+}

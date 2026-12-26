@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "privacy.advertisingId", "module": "privacy", "stringKey": "privacy.advertisingId", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo", "name": "Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.tailoredExperiences", "module": "privacy", "stringKey": "privacy.tailoredExperiences", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy", "name": "TailoredExperiencesWithDiagnosticDataEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.languageList", "module": "privacy", "stringKey": "privacy.languageList", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Control Panel\\International\\User Profile", "name": "HttpAcceptLanguageOptOut"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.appLaunchTracking", "module": "privacy", "stringKey": "privacy.appLaunchTracking", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced", "name": "Start_TrackProgs"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.inkingTyping", "module": "privacy", "stringKey": "privacy.inkingTyping", "risk": "CAUTION", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\InputPersonalization", "name": "RestrictImplicitInkCollection"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": null},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\InputPersonalization", "name": "RestrictImplicitTextCollection"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": null},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore", "name": "HarvestContacts"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": null},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Personalization\\Settings", "name": "AcceptedPrivacyPolicy"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "privacy.onlineSpeech", "module": "privacy", "stringKey": "privacy.onlineSpeech", "risk": "CAUTION", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy", "name": "HasAccepted"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": null}
+      ]
+    },
+    {
+      "id": "privacy.feedbackRequests", "module": "privacy", "stringKey": "privacy.feedbackRequests", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Siuf\\Rules", "name": "NumberOfSIUFInPeriod"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.errorReporting", "module": "privacy", "stringKey": "privacy.errorReporting", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\Windows Error Reporting", "name": "Disabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 0}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.startSuggestions", "module": "privacy", "stringKey": "privacy.startSuggestions", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced", "name": "Start_IrisRecommendations"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.settingsSuggestions", "module": "privacy", "stringKey": "privacy.settingsSuggestions", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-338393Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-353694Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-353696Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.tips", "module": "privacy", "stringKey": "privacy.tips", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SoftLandingEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-338389Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.welcomeScreens", "module": "privacy", "stringKey": "privacy.welcomeScreens", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-310093Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement", "name": "ScoobeSystemSettingEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.lockScreenTips", "module": "privacy", "stringKey": "privacy.lockScreenTips", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "RotatingLockScreenOverlayEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true},
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SubscribedContent-338387Enabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.silentInstalls", "module": "privacy", "stringKey": "privacy.silentInstalls", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "name": "SilentInstalledAppsEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.searchHighlights", "module": "privacy", "stringKey": "privacy.searchHighlights", "risk": "SAFE", "reversibility": "FULL", "scope": "user", "requires": "none", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKCU", "key": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings", "name": "IsDynamicSearchBoxEnabled"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 1}, "absentIsDefault": true}
+      ]
+    },
+    {
+      "id": "privacy.diagnosticData", "module": "privacy", "stringKey": "privacy.diagnosticData", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "reboot", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["Professional", "ProfessionalN", "ProfessionalWorkstation", "ProfessionalWorkstationN", "ProfessionalEducation", "ProfessionalEducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection", "name": "AllowTelemetry"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.diagnosticDataOff", "module": "privacy", "stringKey": "privacy.diagnosticDataOff", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "reboot", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["Enterprise", "EnterpriseN", "EnterpriseS", "EnterpriseSN", "IoTEnterprise", "IoTEnterpriseS", "Education", "EducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection", "name": "AllowTelemetry"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.activityHistory", "module": "privacy", "stringKey": "privacy.activityHistory", "risk": "SAFE", "reversibility": "FULL", "scope": "machine", "requires": "signOut", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "name": "PublishUserActivities"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": false}},
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "name": "UploadUserActivities"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 0}, "windowsDefault": {"exists": false}}
+      ]
+    },
+    {
+      "id": "privacy.recallSnapshots", "module": "privacy", "stringKey": "privacy.recallSnapshots", "risk": "CAUTION", "reversibility": "NONE", "scope": "machine", "requires": "signOut", "supported": {"minBuild": 26100, "maxBuild": null, "editions": ["Professional", "ProfessionalN", "ProfessionalWorkstation", "ProfessionalWorkstationN", "ProfessionalEducation", "ProfessionalEducationN", "Enterprise", "EnterpriseN", "EnterpriseS", "EnterpriseSN", "IoTEnterprise", "IoTEnterpriseS", "Education", "EducationN"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI", "name": "DisableAIDataAnalysis"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 1}, "windowsDefault": {"exists": false}}
+      ]
+    }
+  ]
+}

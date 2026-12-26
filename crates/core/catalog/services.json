@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "debloat.service.diagTrack", "module": "debloat", "stringKey": "debloat.service.diagTrack", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "DiagTrack"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": false, "running": true}}
+      ]
+    },
+    {
+      "id": "debloat.service.maps", "module": "debloat", "stringKey": "debloat.service.maps", "risk": "SAFE", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "MapsBroker"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": true}}
+      ]
+    },
+    {
+      "id": "debloat.service.linkTracking", "module": "debloat", "stringKey": "debloat.service.linkTracking", "risk": "SAFE", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "TrkWks"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": false, "running": true}}
+      ]
+    },
+    {
+      "id": "debloat.service.mediaSharing", "module": "debloat", "stringKey": "debloat.service.mediaSharing", "risk": "SAFE", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "WMPNetworkSvc"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "manual", "delayedAutoStart": false}}
+      ]
+    },
+    {
+      "id": "debloat.service.fax", "module": "debloat", "stringKey": "debloat.service.fax", "risk": "SAFE", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "Fax"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "manual", "delayedAutoStart": false}}
+      ]
+    },
+    {
+      "id": "debloat.service.printing", "module": "debloat", "stringKey": "debloat.service.printing", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "Spooler"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": false, "running": true}}
+      ]
+    },
+    {
+      "id": "debloat.service.search", "module": "debloat", "stringKey": "debloat.service.search", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "WSearch"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": true, "running": true}}
+      ]
+    },
+    {
+      "id": "debloat.service.xbox", "module": "debloat", "stringKey": "debloat.service.xbox", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "XblAuthManager"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "manual", "delayedAutoStart": false}},
+        {"target": {"kind": "service", "name": "XblGameSave"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "manual", "delayedAutoStart": false}},
+        {"target": {"kind": "service", "name": "XboxNetApiSvc"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "manual", "delayedAutoStart": false}}
+      ]
+    },
+    {
+      "id": "debloat.service.sysMain", "module": "debloat", "stringKey": "debloat.service.sysMain", "risk": "EXPERT", "reversibility": "FULL", "scope": "machine", "requires": "none", "supported": {"minBuild": 19045, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "service", "name": "SysMain"}, "apply": {"exists": true, "startType": "disabled", "delayedAutoStart": false, "running": false}, "windowsDefault": {"exists": true, "startType": "auto", "delayedAutoStart": false, "running": true}}
+      ]
+    }
+  ]
+}

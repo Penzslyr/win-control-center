@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "network.throttling", "module": "network", "stringKey": "network.throttling", "risk": "CAUTION", "reversibility": "FULL", "scope": "machine", "requires": "reboot", "supported": {"minBuild": 22000, "maxBuild": null, "editions": ["*"]},
+      "operations": [
+        {"target": {"kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile", "name": "NetworkThrottlingIndex"}, "apply": {"exists": true, "type": "REG_DWORD", "data": 4294967295}, "windowsDefault": {"exists": true, "type": "REG_DWORD", "data": 10}, "absentIsDefault": true}
+      ]
+    }
+  ]
+}

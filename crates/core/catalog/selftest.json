@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "tweaks": [
+    {
+      "id": "selftest.user",
+      "module": "selftest",
+      "stringKey": "selftest.user",
+      "risk": "SAFE",
+      "reversibility": "FULL",
+      "scope": "user",
+      "requires": "none",
+      "supported": { "minBuild": 0, "maxBuild": null, "editions": ["*"] },
+      "operations": [
+        {
+          "target": { "kind": "registry", "hive": "HKCU", "key": "Software\\WinControlCenter\\SelfTest", "name": "Number" },
+          "apply": { "exists": true, "type": "REG_DWORD", "data": 1 },
+          "windowsDefault": null
+        },
+        {
+          "target": { "kind": "registry", "hive": "HKCU", "key": "Software\\WinControlCenter\\SelfTest", "name": "Text" },
+          "apply": { "exists": true, "type": "REG_SZ", "data": "Safety Engine self-test" },
+          "windowsDefault": null
+        }
+      ]
+    },
+    {
+      "id": "selftest.machine",
+      "module": "selftest",
+      "stringKey": "selftest.machine",
+      "risk": "SAFE",
+      "reversibility": "FULL",
+      "scope": "machine",
+      "requires": "none",
+      "supported": { "minBuild": 0, "maxBuild": null, "editions": ["*"] },
+      "operations": [
+        {
+          "target": { "kind": "registry", "hive": "HKLM", "key": "SOFTWARE\\WinControlCenter\\SelfTest", "name": "Number" },
+          "apply": { "exists": true, "type": "REG_DWORD", "data": 1 },
+          "windowsDefault": null
+        }
+      ]
+    }
+  ]
+}
