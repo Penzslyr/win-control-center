@@ -82,6 +82,8 @@ The app is made with Tauri 2, Rust, React and TypeScript:
 
 Installers on the release page are built by [GitHub Actions](.github/workflows/build.yml). Each one is installed on a clean Windows Server 2025 machine, where the available settings are changed and undone again.
 
-## Third-party files
+## License
 
-`Microsoft.Management.Deployment.winmd` comes from [winget-cli](https://github.com/microsoft/winget-cli), under the [MIT License](crates/winget/LICENSE-winget-cli.txt).
+[MIT](LICENSE)
+
+`Microsoft.Management.Deployment.winmd` comes from [winget-cli](https://github.com/microsoft/winget-cli), under its own [MIT License](crates/winget/LICENSE-winget-cli.txt).
