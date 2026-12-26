@@ -67,7 +67,8 @@ for (const scope of ["user", "machine"]) {
 }
 
 const drives = await call("drive_details");
-check("drive details through the helper", !drives.error, JSON.stringify(drives.error));
+// Virtual drives have no such data, and the helper has to say so.
+check("drive details through the helper", !drives.error || drives.error.code === "unavailable", JSON.stringify(drives.error));
 
 const list = async () => (await call("tweaks")).value;
 const start = await list();

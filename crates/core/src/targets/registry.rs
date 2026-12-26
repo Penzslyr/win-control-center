@@ -146,7 +146,7 @@ fn guarded(mut bytes: Vec<u8>) -> Vec<u8> {
 
 fn unhex(text: &str) -> Result<Vec<u8>> {
     let bad = || Error::Invalid("registry data is not valid hex".into());
-    if !text.is_ascii() || text.len() % 2 != 0 {
+    if !text.is_ascii() || !text.len().is_multiple_of(2) {
         return Err(bad());
     }
     (0..text.len())
